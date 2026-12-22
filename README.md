@@ -1,64 +1,69 @@
-<div align="center">
-<br>
-<h1>Ziuus</h1>
-<br>
-<p><b>AI Systems Engineer</b> • Rust · Agentic Systems · Full-Stack</p>
-<br>
-<a href="https://ziuus.runs-on.dev"><img src="https://img.shields.io/badge/Portfolio-2f81f7?style=flat-square&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/ziuus"><img src="https://img.shields.io/badge/LinkedIn-2f81f7?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://x.com/ziusdev"><img src="https://img.shields.io/badge/X-2f81f7?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-<a href="mailto:noelyt101@gmail.com"><img src="https://img.shields.io/badge/Email-2f81f7?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<br>
-<br>
-</div>
+# Ziuus
 
----
-
-### Top Credible Projects
+**AI Systems Engineer** · Rust · Agentic Systems · Full-Stack
 
 <div align="center">
-<a href="https://github.com/ziuus/goroute"><img src="https://img.shields.io/badge/Goroute-0066FF?style=flat-square&logo=go&logoColor=white" alt="Goroute"></a>
-<a href="https://github.com/ziuus/orbit-tui"><img src="https://img.shields.io/badge/Orbit-TUI?style=flat-square&logo=linux&logoColor=white" alt="Orbit"></a>
-<a href="https://github.com/ziuus/settings-tui"><img src="https://img.shields.io/badge/settings-tui?style=flat-square&logo=linux&logoColor=white" alt="settings-tui"></a>
-<a href="https://github.com/ziuus/liquid-glass"><img src="https://img.shields.io/badge/liquid-glass?style=flat-square&logo=wgpu&logoColor=white" alt="liquid-glass"></a>
-<a href="https://github.com/ziuus/atlantis"><img src="https://img.shields.io/badge/Atantis?style=flat-square&logo=docker&logoColor=white" alt="Atantis"></a>
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ziuus)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ziuus)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ziusdev)
+[![Gmail](https://img.shields.io/badge/Gmail-D14835?style=for-the-badge&logo=gmail&logoColor=white)](mailto:noelyt101@gmail.com)
+
 </div>
+
+<br>
+
+## 📊 Stats
 
 <div align="center">
-<br>
-<p><b>Goroute</b> — Sub-millisecond AI gateway & multi-model router (< 5MB RAM)<br>
-<b>Orbit</b> — Extensible terminal workspace & system monitor with WASM plugins<br>
-<b>settings-tui</b> — Unified native control center for Linux (WiFi, Bluetooth, Audio, power)<br>
-<liquid-glass> — Hyper-fluid physics & optical rendering engine (WGPU + WGSL)<br>
-<b>Atantis</b> — Kubernetes incident remediation engine with OPA guardrails</p>
-<br>
+
+| Metric | Value |
+|--------|-------|
+| <img src="https://github-readme-stats.vercel.app/api?username=ziuus&show_icons=true&count_private=true&theme=radical&hide_border=true&count_private=true" width="400" alt="GitHub Stats"> |
+| <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziuus&layout=compact&langs_count=7&theme=radical&hide_border=true&hide=html,css,javascript,typescript" width="400" alt="Top Langs"> |
+
 </div>
 
----
+<br>
 
-### Core Tools & Languages
+## 📈 Contributions
 
 <div align="center">
-<br>
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
-<img src="https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white" alt="QML">
-<br>
-<br>
-<img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun">
-<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React">
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-<br>
-<br>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000000" alt="Linux">
-<img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=000000" alt="Hyprland">
-<img src="https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white" alt="tmux">
-<img src="https://img.shields.io/badge/fish-34C534?style=flat-square&logo=fishshell&logoColor=white" alt="fish">
-<img src="https://img.shields.io/badge/fzf-444c56?style=flat-square&logoColor=white" alt="fzf">
+
+<img src="https://contrib.rocks/profile/ziuus/svg" alt="Contributions" width="400">
+
 </div>
 
----
+<br>
+
+## 🎯 Featured Projects
+
+<div align="center">
+
+| Project | Description |
+|---------|-------------|
+| <a href="https://github.com/ziuus/goroute"><b>Goroute</b></a> | Sub-millisecond AI gateway & multi-model router |
+| <a href="https://github.com/ziuus/orbit-tui"><b>Orbit</b></a> | Terminal workspace & system monitor with WASM plugins |
+| <a href="https://github.com/ziuus/settings-tui"><b>settings-tui</b></a> | Linux control center (WiFi, Bluetooth, Audio, power) |
+| <a href="https://github.com/ziuus/liquid-glass"><b>liquid-glass</b></a> | Fluid physics & optical rendering engine (WGPU + WGSL) |
+| <a href="https://github.com/ziuus/atlantis"><b>Atantis</b></a> | Kubernetes incident remediation with OPA guardrails |
+
+</div>
+
+<br>
+
+## 🛠️ Core Stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+<img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" alt="Bun">
+
+</div>
+
+<br>
 
 <p align="center"><i>AI systems, developer tools, and production-grade infrastructure.</i></p>
