@@ -42,26 +42,32 @@
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**orbit-tui**](https://github.com/ziuus/orbit-tui) | Keyboard-driven terminal dashboard — 6 modes in a ~3MB binary | `Rust` |
-| [**settings-tui**](https://github.com/ziuus/settings-tui) | Native Linux control center for WiFi, Bluetooth, audio, and power | `Rust` |
-| [**liquid-glass**](https://github.com/ziuus/liquid-glass) | Physical liquid glass & optical lensing UI engine for Wayland | `Rust` · `WGSL` |
-| [**goroute**](https://github.com/ziuus/goroute) | High-performance LLM gateway across 338+ providers (<5MB RAM) | `Go` · `Rust` |
-| [**atlantis**](https://github.com/ziuus/atlantis) | Physical optical glass desktop shell for Wayland & Windows | `Rust` · `WGPU` |
+| [**orbit-tui ↗**](https://github.com/ziuus/orbit-tui) | Keyboard-driven terminal dashboard — 6 modes in a ~3MB binary | `Rust` |
+| [**settings-tui ↗**](https://github.com/ziuus/settings-tui) | Native Linux control center for WiFi, Bluetooth, audio, and power | `Rust` |
+| [**liquid-glass ↗**](https://github.com/ziuus/liquid-glass) | Physical liquid glass & optical lensing UI engine for Wayland | `Rust` · `WGSL` |
+| [**goroute ↗**](https://github.com/ziuus/goroute) | High-performance LLM gateway across 338+ providers (<5MB RAM) | `Go` · `Rust` |
+| [**atlantis ↗**](https://github.com/ziuus/atlantis) | Physical optical glass desktop shell for Wayland & Windows | `Rust` · `WGPU` |
 
 ### Tools
 
 <p align="left">
-  <a href="https://www.rust-lang.org/"><img width="32" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /></a>&nbsp;&nbsp;
-  <a href="https://go.dev/"><img width="32" src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" /></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/"><img width="32" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" /></a>&nbsp;&nbsp;
-  <a href="https://www.python.org/"><img width="32" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" /></a>&nbsp;&nbsp;
-  <a href="https://react.dev/"><img width="32" src="https://cdn.simpleicons.org/react/61DAFB" alt="React" /></a>&nbsp;&nbsp;
-  <a href="https://bun.sh/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/bun/FBF0DF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/bun/14151A" /><img width="32" src="https://cdn.simpleicons.org/bun/FBF0DF" alt="Bun" /></picture></a>&nbsp;&nbsp;
-  <a href="https://www.linux.org/"><img width="32" src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" /></a>&nbsp;&nbsp;
-  <a href="https://hyprland.org/"><img width="32" src="https://cdn.simpleicons.org/hyprland/58E1FF" alt="Hyprland" /></a>&nbsp;&nbsp;
-  <a href="https://zed.dev/"><img width="32" src="https://cdn.simpleicons.org/zedindustries/084CCF" alt="Zed" /></a>&nbsp;&nbsp;
-  <a href="https://vscodium.com/"><img width="32" src="https://cdn.simpleicons.org/vscodium/2F80ED" alt="VSCodium" /></a>&nbsp;&nbsp;
-  <a href="https://brave.com/"><img width="32" src="https://cdn.simpleicons.org/brave/FB542B" alt="Brave" /></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/"><img width="32" src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" /></a>&nbsp;&nbsp;
-  <a href="https://www.postgresql.org/"><img width="32" src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" /></a>
+  <a href="https://www.rust-lang.org/"><img width="26" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /></a>&nbsp;&nbsp;
+  <a href="https://go.dev/"><img width="26" src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" /></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/"><img width="26" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" /></a>&nbsp;&nbsp;
+  <a href="https://www.python.org/"><img width="26" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" /></a>&nbsp;&nbsp;
+  <a href="https://react.dev/"><img width="26" src="https://cdn.simpleicons.org/react/61DAFB" alt="React" /></a>&nbsp;&nbsp;
+  <a href="https://bun.sh/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/bun/FBF0DF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/bun/14151A" /><img width="26" src="https://cdn.simpleicons.org/bun/FBF0DF" alt="Bun" /></picture></a>&nbsp;&nbsp;
+  <a href="https://docs.astral.sh/uv/"><img width="26" src="https://cdn.simpleicons.org/uv/DE5FE9" alt="uv" /></a>&nbsp;&nbsp;
+  <a href="https://www.linux.org/"><img width="26" src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" /></a>&nbsp;&nbsp;
+  <a href="https://hyprland.org/"><img width="26" src="https://cdn.simpleicons.org/hyprland/58E1FF" alt="Hyprland" /></a>&nbsp;&nbsp;
+  <a href="https://neovim.io/"><img width="26" src="https://cdn.simpleicons.org/neovim/57A143" alt="Neovim" /></a>&nbsp;&nbsp;
+  <a href="https://zed.dev/"><img width="26" src="https://cdn.simpleicons.org/zedindustries/084CCF" alt="Zed" /></a>&nbsp;&nbsp;
+  <a href="https://vscodium.com/"><img width="26" src="https://cdn.simpleicons.org/vscodium/2F80ED" alt="VSCodium" /></a>&nbsp;&nbsp;
+  <a href="https://sw.kovidgoyal.net/kitty/"><img width="26" src="https://cdn.simpleicons.org/kitty/EA5B28" alt="Kitty" /></a>&nbsp;&nbsp;
+  <a href="https://fishshell.com/"><img width="26" src="https://cdn.simpleicons.org/fishshell/4AAE46" alt="Fish" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/tmux/tmux"><img width="26" src="https://cdn.simpleicons.org/tmux/1BB91F" alt="Tmux" /></a>&nbsp;&nbsp;
+  <a href="https://brave.com/"><img width="26" src="https://cdn.simpleicons.org/brave/FB542B" alt="Brave" /></a>&nbsp;&nbsp;
+  <a href="https://www.docker.com/"><img width="26" src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" /></a>&nbsp;&nbsp;
+  <a href="https://kubernetes.io/"><img width="26" src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes" /></a>&nbsp;&nbsp;
+  <a href="https://www.postgresql.org/"><img width="26" src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" /></a>
 </p>
