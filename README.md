@@ -6,6 +6,7 @@
 <p align="left">
   <a href="https://www.linkedin.com/in/ziuus"><img width="20" src="./assets/linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/ziusdev"><img width="20" src="https://cdn.simpleicons.org/x/8b949e" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/ziuus.dev/"><img width="20" src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:noelyt101@gmail.com"><img width="20" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" /></a>&nbsp;&nbsp;&nbsp;
   <a href="./assets/Noel_Paul_Tomy_Resume.pdf"><img width="20" src="./assets/resume.svg" alt="Resume" /></a>
 </p>
