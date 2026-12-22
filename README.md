@@ -7,9 +7,15 @@
 <br>
 
 - **AI Engineer** building agentic systems, LLM gateways, and tools that solve real problems — mine and other people's
-- I care about software that actually ships: fast, low-overhead, and genuinely useful day-to-day
-- Reach me via [LinkedIn](https://www.linkedin.com/in/ziuus) · [X](https://x.com/ziusdev) · [Email](mailto:noelyt101@gmail.com) · [Resume](./assets/Noel_Paul_Tomy_Resume.pdf)
+- Focused on fast, low-overhead software that ships and stays useful day-to-day
 - Based in Kerala, India — building in public
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/ziuus"><img width="20" src="./assets/linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/ziusdev"><img width="20" src="https://cdn.simpleicons.org/x/8b949e" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:noelyt101@gmail.com"><img width="20" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="./assets/Noel_Paul_Tomy_Resume.pdf"><img width="20" src="./assets/resume.svg" alt="Resume" /></a>
+</p>
 
 *If a workflow slows me down or breaks for others, I build an agent or a 3MB tool to fix it.*
 
@@ -41,12 +47,12 @@
 ### Selected Builds
 
 | Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [**orbit-tui ↗**](https://github.com/ziuus/orbit-tui) | Keyboard-driven terminal dashboard — 6 modes in a ~3MB binary | `Rust` |
-| [**settings-tui ↗**](https://github.com/ziuus/settings-tui) | Native Linux control center for WiFi, Bluetooth, audio, and power | `Rust` |
-| [**liquid-glass ↗**](https://github.com/ziuus/liquid-glass) | Physical liquid glass & optical lensing UI engine for Wayland | `Rust` · `WGSL` |
-| [**goroute ↗**](https://github.com/ziuus/goroute) | High-performance LLM gateway across 338+ providers (<5MB RAM) | `Go` · `Rust` |
-| [**atlantis ↗**](https://github.com/ziuus/atlantis) | Physical optical glass desktop shell for Wayland & Windows | `Rust` · `WGPU` |
+| :--- | :--- | :---: |
+| [**orbit-tui ↗**](https://github.com/ziuus/orbit-tui) | Keyboard-driven terminal dashboard — 6 modes in a ~3MB binary | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /> |
+| [**settings-tui ↗**](https://github.com/ziuus/settings-tui) | Native Linux control center for WiFi, Bluetooth, audio, and power | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /> |
+| [**liquid-glass ↗**](https://github.com/ziuus/liquid-glass) | Physical liquid glass & optical lensing UI engine for Wayland | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" />&nbsp;<img width="18" src="https://cdn.simpleicons.org/wayland/FFBC00" alt="Wayland" /> |
+| [**goroute ↗**](https://github.com/ziuus/goroute) | High-performance LLM gateway across 338+ providers (<5MB RAM) | <img width="18" src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" />&nbsp;<img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /> |
+| [**atlantis ↗**](https://github.com/ziuus/atlantis) | Physical optical glass desktop shell for Wayland & Windows | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" />&nbsp;<img width="18" src="https://cdn.simpleicons.org/webgpu/005A9C" alt="WGPU" /> |
 
 ### Tools
 
