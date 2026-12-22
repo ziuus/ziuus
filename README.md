@@ -6,12 +6,12 @@
 
 <br>
 
-- Building low-overhead **AI infrastructure**, **Rust TUIs**, and **WGPU/Wayland** desktop engines
-- Obsessed with sub-5MB binaries, deterministic systems, and interfaces that feel physical
+- **AI Engineer** building agentic systems, LLM gateways, and tools that solve real problems — mine and other people's
+- I care about software that actually ships: fast, low-overhead, and genuinely useful day-to-day
 - Reach me via [LinkedIn](https://www.linkedin.com/in/ziuus) · [X](https://x.com/ziusdev) · [Email](mailto:noelyt101@gmail.com) · [Resume](https://zius.github.io/Resume/)
-- Based in Kerala, India — shipping open-source systems tools
+- Based in Kerala, India — building in public
 
-*Writing a 3MB Rust TUI because an Electron app wanted 800MB to show CPU usage.*
+*If a workflow slows me down or breaks for others, I build an agent or a 3MB tool to fix it.*
 
 <br>
 

@@ -62,10 +62,10 @@
 
     <!-- Main identity -->
     <text x="28" y="88" class="sans" font-size="34" font-weight="700" letter-spacing="-0.8" fill="#f0f6fc">Zius</text>
-    <text x="28" y="118" class="sans" font-size="15" font-weight="400" fill="#8b949e">AI Systems Engineer · Rust · Agentic Systems · Full-Stack</text>
+    <text x="28" y="118" class="sans" font-size="15" font-weight="400" fill="#8b949e">AI Engineer · Agentic Systems · Rust &amp; Full-Stack</text>
 
     <!-- Subtle footer metadata -->
-    <text x="28" y="148" class="mono" font-size="11" fill="#6e7681">wayland · wgpu · llm-gateways · terminal-uis</text>
+    <text x="28" y="148" class="mono" font-size="11" fill="#6e7681">agents · llm-gateways · developer-tools · open-source</text>
   </g>
 
   <rect x="0.5" y="0.5" width="839" height="167" rx="12" stroke="#30363d" stroke-width="1"/>
