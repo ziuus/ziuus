@@ -51,14 +51,17 @@
 ### Tools
 
 <p align="left">
-  <a href="https://www.rust-lang.org/"><img width="36" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /></a>&nbsp;&nbsp;
-  <a href="https://go.dev/"><img width="36" src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" /></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/"><img width="36" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" /></a>&nbsp;&nbsp;
-  <a href="https://www.python.org/"><img width="36" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" /></a>&nbsp;&nbsp;
-  <a href="https://react.dev/"><img width="36" src="https://cdn.simpleicons.org/react/61DAFB" alt="React" /></a>&nbsp;&nbsp;
-  <a href="https://bun.sh/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/bun/FBF0DF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/bun/14151A" /><img width="36" src="https://cdn.simpleicons.org/bun/FBF0DF" alt="Bun" /></picture></a>&nbsp;&nbsp;
-  <a href="https://www.linux.org/"><img width="36" src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" /></a>&nbsp;&nbsp;
-  <a href="https://hyprland.org/"><img width="36" src="https://cdn.simpleicons.org/hyprland/58E1FF" alt="Hyprland" /></a>&nbsp;&nbsp;
-  <a href="https://www.docker.com/"><img width="36" src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" /></a>&nbsp;&nbsp;
-  <a href="https://www.postgresql.org/"><img width="36" src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" /></a>
+  <a href="https://www.rust-lang.org/"><img width="32" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /></a>&nbsp;&nbsp;
+  <a href="https://go.dev/"><img width="32" src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" /></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/"><img width="32" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" /></a>&nbsp;&nbsp;
+  <a href="https://www.python.org/"><img width="32" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" /></a>&nbsp;&nbsp;
+  <a href="https://react.dev/"><img width="32" src="https://cdn.simpleicons.org/react/61DAFB" alt="React" /></a>&nbsp;&nbsp;
+  <a href="https://bun.sh/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/bun/FBF0DF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/bun/14151A" /><img width="32" src="https://cdn.simpleicons.org/bun/FBF0DF" alt="Bun" /></picture></a>&nbsp;&nbsp;
+  <a href="https://www.linux.org/"><img width="32" src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" /></a>&nbsp;&nbsp;
+  <a href="https://hyprland.org/"><img width="32" src="https://cdn.simpleicons.org/hyprland/58E1FF" alt="Hyprland" /></a>&nbsp;&nbsp;
+  <a href="https://zed.dev/"><img width="32" src="https://cdn.simpleicons.org/zedindustries/084CCF" alt="Zed" /></a>&nbsp;&nbsp;
+  <a href="https://vscodium.com/"><img width="32" src="https://cdn.simpleicons.org/vscodium/2F80ED" alt="VSCodium" /></a>&nbsp;&nbsp;
+  <a href="https://brave.com/"><img width="32" src="https://cdn.simpleicons.org/brave/FB542B" alt="Brave" /></a>&nbsp;&nbsp;
+  <a href="https://www.docker.com/"><img width="32" src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" /></a>&nbsp;&nbsp;
+  <a href="https://www.postgresql.org/"><img width="32" src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" /></a>
 </p>
