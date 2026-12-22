@@ -40,11 +40,11 @@
 
 ### Building
 
-- [**orbit-tui**](https://github.com/ziuus/orbit-tui) — keyboard-driven terminal dashboard in Rust (~3MB binary)
+- [**orbit-tui**](https://github.com/ziuus/orbit-tui) — complete terminal system dashboard in Rust (~3MB binary, 0.5% CPU)
+- [**settings-tui**](https://github.com/ziuus/settings-tui) — the missing native settings software for Linux power users
 - [**goroute**](https://github.com/ziuus/goroute) — LLM gateway across 338+ providers in Go + Rust (<5MB RAM)
-- [**settings-tui**](https://github.com/ziuus/settings-tui) — native Linux control center for WiFi, Bluetooth, audio, and power
-- [**liquid-glass**](https://github.com/ziuus/liquid-glass) — physical liquid glass & optical lensing engine for Wayland
-- [**atlantis**](https://github.com/ziuus/atlantis) — optical glass desktop shell for Wayland & Windows
+- [**liquid-glass**](https://github.com/ziuus/liquid-glass) — cross-platform physical optical glass UI engine (Linux & Windows, WGPU + WGSL)
+- [**atlantis**](https://github.com/ziuus/atlantis) — physical optical glass desktop shell for Wayland & Windows
 
 ### Tools
 
