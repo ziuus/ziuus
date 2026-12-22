@@ -8,7 +8,7 @@
 
 - **AI Engineer** building agentic systems, LLM gateways, and tools that solve real problems — mine and other people's
 - I care about software that actually ships: fast, low-overhead, and genuinely useful day-to-day
-- Reach me via [LinkedIn](https://www.linkedin.com/in/ziuus) · [X](https://x.com/ziusdev) · [Email](mailto:noelyt101@gmail.com) · [Resume](https://ziuus.github.io/Resume/)
+- Reach me via [LinkedIn](https://www.linkedin.com/in/ziuus) · [X](https://x.com/ziusdev) · [Email](mailto:noelyt101@gmail.com) · [Resume](./assets/Noel_Paul_Tomy_Resume.pdf)
 - Based in Kerala, India — building in public
 
 *If a workflow slows me down or breaks for others, I build an agent or a 3MB tool to fix it.*
