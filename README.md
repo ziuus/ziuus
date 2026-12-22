@@ -1,10 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Zius — AI Systems Engineer" src="./assets/hero-dark.svg" width="100%" />
-</picture>
-
-<br>
+## Hey, I'm Zius
 
 - **AI Engineer** building agentic systems, LLM gateways, and tools that solve real problems — mine and other people's
 - Focused on fast, low-overhead software that ships and stays useful day-to-day
@@ -44,15 +38,13 @@
   </picture>
 </p>
 
-### Selected Builds
+### Building
 
-| Project | What it does | Stack |
-| :--- | :--- | :---: |
-| [**orbit-tui ↗**](https://github.com/ziuus/orbit-tui) | Keyboard-driven terminal dashboard — 6 modes in a ~3MB binary | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /> |
-| [**settings-tui ↗**](https://github.com/ziuus/settings-tui) | Native Linux control center for WiFi, Bluetooth, audio, and power | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /> |
-| [**liquid-glass ↗**](https://github.com/ziuus/liquid-glass) | Physical liquid glass & optical lensing UI engine for Wayland | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" />&nbsp;<img width="18" src="https://cdn.simpleicons.org/wayland/FFBC00" alt="Wayland" /> |
-| [**goroute ↗**](https://github.com/ziuus/goroute) | High-performance LLM gateway across 338+ providers (<5MB RAM) | <img width="18" src="https://cdn.simpleicons.org/go/00ADD8" alt="Go" />&nbsp;<img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" /> |
-| [**atlantis ↗**](https://github.com/ziuus/atlantis) | Physical optical glass desktop shell for Wayland & Windows | <img width="18" src="https://cdn.simpleicons.org/rust/DEA584" alt="Rust" />&nbsp;<img width="18" src="https://cdn.simpleicons.org/webgpu/005A9C" alt="WGPU" /> |
+- [**orbit-tui**](https://github.com/ziuus/orbit-tui) — keyboard-driven terminal dashboard in Rust (~3MB binary)
+- [**goroute**](https://github.com/ziuus/goroute) — LLM gateway across 338+ providers in Go + Rust (<5MB RAM)
+- [**settings-tui**](https://github.com/ziuus/settings-tui) — native Linux control center for WiFi, Bluetooth, audio, and power
+- [**liquid-glass**](https://github.com/ziuus/liquid-glass) — physical liquid glass & optical lensing engine for Wayland
+- [**atlantis**](https://github.com/ziuus/atlantis) — optical glass desktop shell for Wayland & Windows
 
 ### Tools
 
