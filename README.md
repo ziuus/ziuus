@@ -15,16 +15,18 @@
 
 <br>
 
-<!-- Stats & Top Languages (Light) -->
+<!-- Stats & Top Languages (Adaptive) -->
 <p align="left">
-  <img src="https://readme-stats-fast.vercel.app/api?username=ziuus&hide_border=true&card_width=360&show_icons=true&rank_icon=github&cache_seconds=86400#gh-light-mode-only" alt="GitHub Stats" />
-  <img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=ziuus&hide_border=true&card_width=360&langs_count=8&layout=compact&cache_seconds=86400#gh-light-mode-only" alt="Top Languages" />
-</p>
-
-<!-- Stats & Top Languages (Dark) -->
-<p align="left">
-  <img src="https://readme-stats-fast.vercel.app/api?username=ziuus&hide_border=true&card_width=360&show_icons=true&rank_icon=github&theme=github_dark&cache_seconds=86400#gh-dark-mode-only" alt="GitHub Stats" />
-  <img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=ziuus&hide_border=true&card_width=360&langs_count=8&layout=compact&theme=github_dark&cache_seconds=86400#gh-dark-mode-only" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api?username=ziuus&hide_border=true&card_width=360&show_icons=true&rank_icon=github&theme=github_dark&bg_color=0d1117&cache_seconds=86400" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-stats-fast.vercel.app/api?username=ziuus&hide_border=true&card_width=360&show_icons=true&rank_icon=github&bg_color=ffffff&cache_seconds=86400" />
+    <img src="https://readme-stats-fast.vercel.app/api?username=ziuus&hide_border=true&card_width=360&show_icons=true&rank_icon=github&theme=github_dark&bg_color=0d1117&cache_seconds=86400" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-fast.vercel.app/api/top-langs/?username=ziuus&hide_border=true&card_width=360&langs_count=8&layout=compact&theme=github_dark&bg_color=0d1117&cache_seconds=86400" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-stats-fast.vercel.app/api/top-langs/?username=ziuus&hide_border=true&card_width=360&langs_count=8&layout=compact&bg_color=ffffff&cache_seconds=86400" />
+    <img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=ziuus&hide_border=true&card_width=360&langs_count=8&layout=compact&theme=github_dark&bg_color=0d1117&cache_seconds=86400" alt="Top Languages" />
+  </picture>
 </p>
 
 <!-- Contribution Streak (Adaptive) -->
