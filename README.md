@@ -2,7 +2,6 @@
 
 - **AI Engineer** building agentic systems, LLM gateways, and tools that solve real problems — mine and other people's
 - Focused on fast, low-overhead software that ships and stays useful day-to-day
-- Based in Kerala, India — building in public
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ziuus"><img width="20" src="./assets/linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
