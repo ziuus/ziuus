@@ -29,15 +29,6 @@
   </picture>
 </p>
 
-<!-- Contribution Streak (Adaptive) -->
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ziuus&hide_border=true&disable_animations=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=6e7681" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ziuus&hide_border=true&disable_animations=true&background=ffffff&stroke=d0d7de&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=656d76&currStreakNum=1f2328&sideNums=1f2328&dates=8c959f" />
-    <img src="https://streak-stats.demolab.com?user=ziuus&hide_border=true&disable_animations=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=6e7681" alt="GitHub Streak" />
-  </picture>
-</p>
-
 <!-- Contribution Grid Snake -->
 <p align="left">
   <picture>
