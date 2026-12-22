@@ -1,6 +1,6 @@
 <div align="center">
 
-# Noel Paul Tomy
+# Ziuus
 
 **AI Systems Engineer**  
 Rust · Agentic Systems · Full-Stack
@@ -58,7 +58,7 @@ I build AI systems and developer tools, mostly in Rust and TypeScript.
 
 **Languages**
 
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white" alt="QML">
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white" alt="QML">
 
 **Frameworks & runtimes**
 
@@ -70,7 +70,7 @@ I build AI systems and developer tools, mostly in Rust and TypeScript.
 
 **Environment**
 
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000000" alt="Linux"> <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=000000" alt="Hyprland"> <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim"> <img src="https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white" alt="tmux"> <img src="https://img.shields.io/badge/fish-34C534?style=flat-square&logo=fishshell&logoColor=white" alt="fish"> <img src="https://img.shields.io/badge/kitty-444c56?style=flat-square&logoColor=white" alt="kitty"> <img src="https://img.shields.io/badge/fzf-444c56?style=flat-square&logoColor=white" alt="fzf">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000000" alt="Linux"> <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=000000" alt="Hyprland"> <img src="https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white" alt="tmux"> <img src="https://img.shields.io/badge/fish-34C534?style=flat-square&logo=fishshell&logoColor=white" alt="fish"> <img src="https://img.shields.io/badge/kitty-444c56?style=flat-square&logoColor=white" alt="kitty"> <img src="https://img.shields.io/badge/fzf-444c56?style=flat-square&logoColor=white" alt="fzf">
 
 <div align="center">
 
